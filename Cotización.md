@@ -39,6 +39,13 @@ La propuesta consiste en desarrollar sistema web complementario que permitan a l
 
 ---
 
+## Vistas del Sitio Web
+
+![carga](https://github.com/user-attachments/assets/4f1eb752-617c-42f2-8f26-97744cb21d7c)
+
+
+---
+
 ## Impacto esperado
 Este sistema beneficiará tanto al instituto como a los estudiantes, garantizando una gestión financiera más eficiente y mejorando significativamente la experiencia del usuario al simplificar los procesos de pago. Además, permitirá a CEINCE mantener su compromiso con la innovación tecnológica y la excelencia académica, posicionándose como una institución moderna y adaptada a las necesidades actuales.
 
