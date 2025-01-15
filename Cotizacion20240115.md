@@ -3,14 +3,19 @@ Cotizacion de sistema
 ## Stacks
 
 ### Stack 1
-#### Bd : Posgrest
-#### Backend : Java
-#### Frontend : React-nave
+
+|Bd|Postgrest|
+|-|-|
+|Bd | Posgrest |
+|Backend | Java |
+|Frontend | React-nave |
 
 ### Stack 2
-#### Bd : Posgrest
-#### Backend : Php
-#### Frontend : Laravel
+|Bd|Postgrest|
+|-|-|
+|Bd | Posgrest|
+|Backend | Php|
+|Frontend | Laravel|
 
 
 ## Introduccion
