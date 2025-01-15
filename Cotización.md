@@ -1,4 +1,4 @@
-# Introduccion
+# Introducción
 
 En un mundo donde la tecnología está transformando todas las áreas de nuestra vida diaria, la digitalización de procesos administrativos se ha vuelto fundamental para optimizar tiempo, recursos y ofrecer comodidad a los usuarios. Con este objetivo, el Instituto CEINCE, líder en la formación de profesionales en enfermería, busca implementar una solución digital innovadora que facilite el pago de mensualidades a través de códigos QR.
 
