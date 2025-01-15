@@ -45,7 +45,7 @@ La propuesta consiste en desarrollar sistema web complementario que permitan a l
 ![carga](https://github.com/user-attachments/assets/4f1eb752-617c-42f2-8f26-97744cb21d7c)
 
 ### 2. Pagos
-![image](https://github.com/user-attachments/assets/3f7dc030-9789-4ce0-81ac-74e85264b208)
+![image](https://github.com/user-attachments/assets/349a8d6b-8891-4ea4-bcd0-23a81859e689)
 
 ### 3. Historial
 ![05-Historial](https://github.com/user-attachments/assets/ae52915a-f21a-4c69-9b3d-d2943778443c)
