@@ -18,6 +18,9 @@ Tanbien al momento de hacer el pago se debe amortizar la cuota automaticamente y
 
 ## Integraciones
 
+- Registrar plan de pagos (Admin)
+- Reporte de cuotas pendientes y pagadas
+- Realizar el pago de las cuotas (Admin/Cliente)
 - Integracion directa con el banco economico. ($ 0.000,00)
 - Enviar la factura a impuestos nacionales (SIAT)`. ($ 0.000,00)
 
