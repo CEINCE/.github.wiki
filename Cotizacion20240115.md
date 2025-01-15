@@ -1,5 +1,8 @@
 Cotizacion de sistema 
 
+![logoOk 1](https://github.com/user-attachments/assets/7ea7e408-2f10-4476-9619-2fc515e0d5c2)
+
+
 ## Stacks
 
 ### Stack 1
