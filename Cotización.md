@@ -41,7 +41,11 @@ La propuesta consiste en desarrollar sistema web complementario que permitan a l
 
 ## Vistas del Sitio Web
 
+1. Carga
 ![carga](https://github.com/user-attachments/assets/4f1eb752-617c-42f2-8f26-97744cb21d7c)
+
+2. Pagos
+![image](https://github.com/user-attachments/assets/3f7dc030-9789-4ce0-81ac-74e85264b208)
 
 
 ---
