@@ -1,0 +1,31 @@
+Cotizacion de sistema 
+
+## Stacks
+
+### Stack 1
+#### Bd : Posgrest
+#### Backend : Java
+#### Frontend : React-nave
+
+### Stack 2
+#### Bd : Posgrest
+#### Backend : Php
+#### Frontend : Laravel
+
+
+## Introduccion
+
+Sistema WEB de ventas con cobro automatico y facturacion.
+
+La herramienta es un sistema integrado en el cual se puedan registrar las cuotas y pagar los servicios por `qr`.
+Tanbien al momento de hacer el pago se debe amortizar la cuota automaticamente y enviar la factura en inpuestos, al correo y al wtspp del cliente.
+
+## Integraciones
+
+- Integracion directa con el banco economico. ($ 0.000,00)
+- Enviar la factura a impuestos nacionales (SIAT)`. ($ 0.000,00)
+
+
+ 
+
+
