@@ -1,4 +1,4 @@
-Cotizacion de sistema 
+Cotización de Sistema 
 
 ![logoOk 1](https://github.com/user-attachments/assets/7ea7e408-2f10-4476-9619-2fc515e0d5c2)
 
@@ -12,7 +12,7 @@ Cotizacion de sistema
 |#1| Postgrest| Java | React-nave |
 |#2| ???| Php | Laravel |
 
-## Introduccion
+## Introducción
 
 Sistema WEB de ventas con cobro automático y facturación.
 
