@@ -1,3 +1,5 @@
+![logoOk 1](https://github.com/user-attachments/assets/7ea7e408-2f10-4476-9619-2fc515e0d5c2)
+
 # Introducción
 
 En un mundo donde la tecnología está transformando todas las áreas de nuestra vida diaria, la digitalización de procesos administrativos se ha vuelto fundamental para optimizar tiempo, recursos y ofrecer comodidad a los usuarios. Con este objetivo, el Instituto CEINCE, líder en la formación de profesionales en enfermería, busca implementar una solución digital innovadora que facilite el pago de mensualidades a través de códigos QR.
@@ -6,6 +8,25 @@ En un mundo donde la tecnología está transformando todas las áreas de nuestra
 
 La propuesta consiste en desarrollar sistema web complementario que permitan a los estudiantes gestionar sus pagos de manera rápida, segura y accesible desde cualquier lugar. Este sistema no solo mejorará la experiencia del usuario, sino que también reducirá las tareas administrativas relacionadas con el seguimiento de los pagos, brindando al instituto mayor eficiencia y control.
 
+### Stack 1
+
+|Stack|Bd|Backend|Frontend|
+|-|-|-|-|
+|#1| Postgrest| Java | React-nave |
+|#2| ???| Php | Laravel |
+
+Sistema WEB de ventas con cobro automático y facturación.
+
+La herramienta es un sistema integrado en el cual se puedan registrar las cuotas y pagar los servicios por `QR`.
+También al momento de hacer el pago se debe amortizar la cuota automáticamente y enviar la factura en inpuestos, al correo y al whatsApp del cliente.
+
+## Integraciones
+
+- Registrar plan de pagos (Admin)
+- Reporte de cuotas pendientes y pagadas
+- Realizar el pago de las cuotas (Admin/Cliente)
+- Integración directa con el Banco Económico. ($ 0.000,00)
+- Enviar la factura a Impuestos Nacionales (SIAT)`. ($ 0.000,00)
 
 ## Funciones del Sistema Web
 
