@@ -35,7 +35,9 @@ También al momento de hacer el pago se debe amortizar la cuota automáticamente
 |Desarrollo Web|1 Mes|4.200,00 Bs.|
 |Integración Qr|1 Mes|8.400,00 Bs.|
 
-El costo total será de **14.000,00 Bs.**  sin factura
+El costo total será de **14.000,00 Bs.**  sin factura.
+
+Si tienen observaciones o desean ajustar detalles, estamos a disposición para discutirlos. 😊
 
 ## **Tiempo de Desarrollo**  
 El proyecto será entregado en un plazo de **1 mes y medio**. Este tiempo incluye:
