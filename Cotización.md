@@ -55,6 +55,12 @@ El proyecto será entregado en un plazo de **1 mes y medio**. Este tiempo incluy
 - Capacitación básica para el uso del sistema (si es necesario).  
 - Corrección de errores menores y ajustes finales.  
 
+## **Condiciones**  
+
+- El proyecto no incluye integración con Siat.  
+- El monto deberá ser pagado de la siguiente manera:  
+  - **50% al inicio del proyecto.**  
+  - **50% al finalizar el desarrollo y tras la entrega satisfactoria.** 
 
 ## Funciones del Sistema Web
 
