@@ -36,6 +36,27 @@ También al momento de hacer el pago se debe amortizar la cuota automáticamente
 |Desarrollo Web|1 Mes|$400,00|
 |Integración Qr|1 Mes|$2.000,00|
 
+El costo total será de **2.500,00**  sin factura
+
+## **Tiempo de Desarrollo**  
+El proyecto será entregado en un plazo de **1 mes y medio**. Este tiempo incluye:
+
+### **Primera Fase (2 semanas):**  
+- Análisis de requerimientos específicos del cliente.  
+- Configuración inicial y conexión al entorno de pruebas del Banco Económico.  
+- Desarrollo de las funcionalidades base del sistema.  
+
+### **Segunda Fase (3 semanas):**  
+- Integración de la API/SDK proporcionada por el banco.  
+- Diseño y desarrollo del front-end y back-end según lo requerido.  
+- Implementación de seguridad para las transacciones.  
+
+### **Tercera Fase (2 semanas):**  
+- Pruebas finales en entorno de producción.  
+- Capacitación básica para el uso del sistema (si es necesario).  
+- Corrección de errores menores y ajustes finales.  
+
+
 ## Funciones del Sistema Web
 
 ### 1. Gestión de estudiantes
