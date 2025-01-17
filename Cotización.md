@@ -25,8 +25,16 @@ También al momento de hacer el pago se debe amortizar la cuota automáticamente
 - Registrar plan de pagos (Admin)
 - Reporte de cuotas pendientes y pagadas
 - Realizar el pago de las cuotas (Admin/Cliente)
-- Integración directa con el Banco Económico. ($ 0.000,00)
-- Enviar la factura a Impuestos Nacionales (SIAT)`. ($ 0.000,00)
+- Integración directa con el Banco Económico. 
+- Enviar la factura a Impuestos Nacionales (SIAT)`. 
+
+## Costos
+
+|Servicio|Tiempo|Precio|
+|--------|------|------|
+|Diseño |1 Semana|$100,00|
+|Desarrollo Web|1 Mes|$400,00|
+|Integración Qr|1 Mes|$2.000,00|
 
 ## Funciones del Sistema Web
 
