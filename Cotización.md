@@ -26,7 +26,6 @@ También al momento de hacer el pago se debe amortizar la cuota automáticamente
 - Reporte de cuotas pendientes y pagadas
 - Realizar el pago de las cuotas (Admin/Cliente)
 - Integración directa con el Banco Económico. 
-- Enviar la factura a Impuestos Nacionales (SIAT)`. 
 
 ## Costos
 
