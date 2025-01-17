@@ -13,7 +13,7 @@ La propuesta consiste en desarrollar sistema web complementario que permitan a l
 |Stack|Bd|Backend|Frontend|
 |-|-|-|-|
 |#1| Postgrest| Java | React-native |
-|#2| ???| Php | Laravel |
+|#2| MySql| Php | Laravel |
 
 Sistema WEB de ventas con cobro automático y facturación.
 
@@ -57,6 +57,7 @@ El proyecto será entregado en un plazo de **1 mes y medio**. Este tiempo incluy
 
 ## **Condiciones**  
 
+- Los precios y tiempos establecidos se mantendrán sin cambios, independientemente del lenguaje de programación elegido (Java, React Native, PHP, Laravel).
 - El proyecto no incluye integración con Siat.  
 - El monto deberá ser pagado de la siguiente manera:  
   - **50% al inicio del proyecto.**  
