@@ -12,7 +12,7 @@ La propuesta consiste en desarrollar sistema web complementario que permitan a l
 
 |Stack|Bd|Backend|Frontend|
 |-|-|-|-|
-|#1| Postgrest| Java | React-nave |
+|#1| Postgrest| Java | React-native |
 |#2| ???| Php | Laravel |
 
 Sistema WEB de ventas con cobro automático y facturación.
