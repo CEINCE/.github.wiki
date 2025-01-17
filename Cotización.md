@@ -31,9 +31,9 @@ También al momento de hacer el pago se debe amortizar la cuota automáticamente
 
 |Servicio|Tiempo|Precio|
 |--------|------|------|
-|Diseño |1 Semana|$100,00|
-|Desarrollo Web|1 Mes|$400,00|
-|Integración Qr|1 Mes|$2.000,00|
+|Diseño |1 Semana|$50,00|
+|Desarrollo Web|1 Mes|$250,00|
+|Integración Qr|1 Mes|$1.200,00|
 
 El costo total será de **2.500,00**  sin factura
 
